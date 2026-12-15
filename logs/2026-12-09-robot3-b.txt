@@ -1,0 +1,28 @@
+meam520@meam520-Panda-Robot-3:~$ cd ~/meam520_ws/src/meam520_labs/labs/final
+meam520@meam520-Panda-Robot-3:~/meam520_ws/src/meam520_labs/labs/final$ python3 final.py pick
+[INFO] [1796838225.254224]: Waiting for collision behaviour services...
+[INFO] [1796838226.467425]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1796838226.572902992]: Loading robot model 'panda'...
+[ INFO] [1796838227.708583772]: Ready to take commands for planning group panda_arm.
+[FATAL] [1796838227.714009175]: Group 'hand' was not found.
+[INFO] [1796838227.714358]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1796838228.250320]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1796838228.254413]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode pick
+Closing with close_gripper()
+Press Enter to start. The arm does not move until you do. 
+Gripper opened in 0.5 s (t=0.5 s).
+Moving the camera over the static pad
+  target joints [-0.153  0.076 -0.163 -1.321  0.013  1.396  0.472]
+[INFO] [1796838234.455314]: ArmController: Trajectory controlling complete
+  arrived at t=5.3 s, joint error 0.002 rad, moved 0.000 rad
+Blocks in the base frame (meters):
+  cube0_static      x=  0.622  y= -0.464  z= 0.367  yaw=+41.1 deg  tilt= 1.3 deg  frames= 8  pad_dist=0.301
+  cube2_static      x=  0.412  y= -0.350  z= 0.430  yaw= +3.5 deg  tilt= 0.2 deg  frames= 8  pad_dist=0.235
+  cube6_static      x=  0.602  y= -0.475  z= 0.306  yaw= -4.6 deg  tilt=23.0 deg  frames= 9  pad_dist=0.309
+Static pad center is x=0.562 y=-0.169. Camera z is not used to set the grasp height.
+No cube on the static pad.
+pick stopped without a block on the goal pad. The lines above say where.
+

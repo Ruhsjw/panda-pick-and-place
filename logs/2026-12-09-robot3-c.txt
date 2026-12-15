@@ -1,0 +1,70 @@
+meam520@meam520-Panda-Robot-3:~$  cd ~/meam520_ws/src/meam520_labs/labs/final
+meam520@meam520-Panda-Robot-3:~/meam520_ws/src/meam520_labs/labs/final$  python3 final.py pick
+[INFO] [1796839472.676966]: Waiting for collision behaviour services...
+[INFO] [1796839473.889012]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1796839473.984507345]: Loading robot model 'panda'...
+[ INFO] [1796839475.221465423]: Ready to take commands for planning group panda_arm.
+[FATAL] [1796839475.227764671]: Group 'hand' was not found.
+[INFO] [1796839475.228110]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1796839475.719865]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1796839475.723879]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode pick
+Closing with close_gripper()
+Press Enter to start. The arm does not move until you do. 
+Gripper opened in 0.5 s (t=0.5 s).
+Moving the camera over the static pad
+  target joints [-0.153  0.076 -0.163 -1.321  0.013  1.396  0.472]
+[INFO] [1796839482.842417]: ArmController: Trajectory controlling complete
+  arrived at t=6.2 s, joint error 0.001 rad, moved 1.157 rad
+Blocks in the base frame (meters):
+  cube0_static      x=  0.515  y= -0.364  z= 0.452  yaw=+14.4 deg  tilt= 1.0 deg  frames=13  pad_dist=0.201
+  cube2_static      x=  0.451  y= -0.292  z= 0.430  yaw=+20.0 deg  tilt= 0.4 deg  frames=14  pad_dist=0.166
+  cube6_static      x=  0.411  y= -0.352  z= 0.468  yaw=+34.1 deg  tilt= 0.6 deg  frames=14  pad_dist=0.237
+  rect2_static      x=  0.421  y= -0.387  z= 0.449  yaw=-57.5 deg  tilt= 1.1 deg  frames=14  pad_dist=0.260
+Static pad center is x=0.562 y=-0.169. Camera z is not used to set the grasp height.
+High-scan calibration landmark: cube2_static
+Turning the wrist at scan height for camera calibration
+  target joints [-0.191  0.231 -0.19  -1.116  0.044  1.341 -1.151]
+[INFO] [1796839490.106407]: ArmController: Trajectory controlling complete
+  arrived at t=13.0 s, joint error 0.001 rad, moved 1.644 rad
+cube2_static reads 8 cm or more from where it was. Not using that reading.
+No usable second scan reading for cube2_static
+STOP at scan height: camera calibration failed.
+pick stopped without a block on the goal pad. The lines above say where.
+meam520@meam520-Panda-Robot-3:~/meam520_ws/src/meam520_labs/labs/final$  python3 final.py pick
+[INFO] [1796839523.890584]: Waiting for collision behaviour services...
+[INFO] [1796839525.101569]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1796839525.186186659]: Loading robot model 'panda'...
+[ INFO] [1796839526.371063600]: Ready to take commands for planning group panda_arm.
+[FATAL] [1796839526.375851511]: Group 'hand' was not found.
+[INFO] [1796839526.376322]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1796839526.915367]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1796839526.925186]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode pick
+Closing with close_gripper()
+Press Enter to start. The arm does not move until you do. 
+Gripper opened in 0.4 s (t=0.5 s).
+Moving the camera over the static pad
+  target joints [-0.153  0.076 -0.164 -1.321  0.013  1.396  0.472]
+[INFO] [1796839535.374862]: ArmController: Trajectory controlling complete
+  arrived at t=7.4 s, joint error 0.001 rad, moved 1.644 rad
+Blocks in the base frame (meters):
+  cube0_static      x=  0.493  y= -0.366  z= 0.450  yaw= +9.6 deg  tilt= 0.9 deg  frames=13  pad_dist=0.208
+  cube2_static      x=  0.448  y= -0.291  z= 0.430  yaw=+13.7 deg  tilt= 0.3 deg  frames=14  pad_dist=0.167
+  cube6_static      x=  0.395  y= -0.319  z= 0.500  yaw=-42.0 deg  tilt=42.1 deg  frames= 2  pad_dist=0.224
+  rect2_static      x=  0.401  y= -0.350  z= 0.448  yaw=-58.4 deg  tilt= 0.5 deg  frames=14  pad_dist=0.242
+Static pad center is x=0.562 y=-0.169. Camera z is not used to set the grasp height.
+High-scan calibration landmark: cube2_static
+Turning the wrist at scan height for camera calibration
+  target joints [-0.191  0.231 -0.19  -1.115  0.044  1.341 -1.151]
+[INFO] [1796839542.699286]: ArmController: Trajectory controlling complete
+  arrived at t=14.2 s, joint error 0.001 rad, moved 1.644 rad
+cube2_static reads 8 cm or more from where it was. Not using that reading.
+No usable second scan reading for cube2_static
+STOP at scan height: camera calibration failed.
+pick stopped without a block on the goal pad. The lines above say where.
+

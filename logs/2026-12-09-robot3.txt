@@ -1,0 +1,75 @@
+meam520@meam520-Panda-Robot-3:~$ cd ~/meam520_ws/src/meam520_labs/labs/final
+meam520@meam520-Panda-Robot-3:~/meam520_ws/src/meam520_labs/labs/final$ python3 final.py pick
+[INFO] [1796836356.268121]: Waiting for collision behaviour services...
+[INFO] [1796836357.477155]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1796836357.560988072]: Loading robot model 'panda'...
+[ INFO] [1796836358.853486705]: Ready to take commands for planning group panda_arm.
+[FATAL] [1796836358.860119658]: Group 'hand' was not found.
+[INFO] [1796836358.860621]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1796836359.329255]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1796836359.331338]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode pick
+Closing with close_gripper()
+Press Enter to start. The arm does not move until you do. 
+Moving the camera over the static pad
+  target joints [-0.153  0.076 -0.164 -1.321  0.013  1.396  0.472]
+[INFO] [1796836366.721658]: ArmController: Trajectory controlling complete
+  arrived at t=5.4 s, joint error 0.001 rad, moved 0.351 rad
+Blocks in the base frame (meters):
+  cube0_static      x=  0.390  y= -0.271  z= 0.450  yaw=+12.5 deg  tilt= 0.6 deg  frames=10  pad_dist=0.200
+  cube2_static      x=  0.474  y= -0.378  z= 0.433  yaw=+44.5 deg  tilt= 0.6 deg  frames=10  pad_dist=0.227
+  cube6_static      x=  0.481  y= -0.241  z= 0.445  yaw=+13.7 deg  tilt= 2.6 deg  frames=10  pad_dist=0.108
+Static pad center is x=0.562 y=-0.169. Camera z is not used to set the grasp height.
+Order: cube6_static (on another block)
+Block 1 of the stack is cube6_static at [ 0.481 -0.241]
+Moving the camera over cube6_static for a closer look
+  target joints [-0.24  -0.155 -0.24  -1.907 -0.037  1.756  0.076]
+[INFO] [1796836373.381574]: ArmController: Trajectory controlling complete
+  arrived at t=11.6 s, joint error 0.001 rad, moved 0.836 rad
+Turning the hand a quarter turn about the camera for a second look
+  target joints [-0.245 -0.018 -0.259 -1.756 -0.005  1.738 -1.529]
+[INFO] [1796836379.066036]: ArmController: Trajectory controlling complete
+  arrived at t=17.3 s, joint error 0.001 rad, moved 1.617 rad
+cube6_static is not in view from the second angle. Camera offset not measured.
+cube6_static is at x=0.534 y=-0.217, 58 mm from where the camera was aimed, yaw +6.8 deg.
+That is far from the middle of the picture. Looking once more from above it.
+Moving the camera over cube6_static for a closer look
+  target joints [-0.222  0.092 -0.222 -1.623  0.02   1.712 -1.35 ]
+[INFO] [1796836384.816054]: ArmController: Trajectory controlling complete
+  arrived at t=23.0 s, joint error 0.001 rad, moved 0.254 rad
+cube6_static is not in view from above it. Going by the last reading.
+Moving over the block
+  target joints [-0.192  0.068 -0.199 -1.915  0.015  1.982 -1.301]
+[INFO] [1796836390.674967]: ArmController: Trajectory controlling complete
+  arrived at t=28.9 s, joint error 0.001 rad, moved 0.402 rad
+Down onto the block
+  target joints [-0.271  0.128 -0.119 -2.023  0.018  2.15  -1.303]
+[ERROR] [1796836391.728850]: Got a transition callback on a goal handle that we're not tracking
+[INFO] [1796836395.476956]: ArmController: Trajectory controlling complete
+  arrived at t=33.7 s, joint error 0.001 rad, moved 0.237 rad
+Gripper closed in 2.7 s (t=36.4 s), fingers 0.3 mm apart.
+Nothing between the fingers at 0.285 m.
+Gripper opened in 2.5 s (t=38.8 s).
+Down one more block height
+  target joints [-0.314  0.191 -0.075 -2.076  0.018  2.266 -1.304]
+[ERROR] [1796836402.586433]: Collision detected. ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796836403.093527]: ArmController: Trajectory controlling complete
+CONTACT at t=41.3 s. Down one more block height ended 0.127 rad from its target with the arm reporting a collision.
+The hand touched something on the way down to cube6_static .
+Resetting the collision reflex.
+[INFO] [1796836403.623987]: Collision detected!
+[INFO] [1796836403.931657]: Sending error recovery goal
+[INFO] [1796836403.938167]: Collision Reflex was reset
+[INFO] [1796836403.953337]: ArmInterface: Trajectory controlling complete
+The arm is free again at t=42.7 s.
+Rising off the contact
+  target joints [-0.227  0.057 -0.164 -1.867  0.01   1.933 -1.297]
+[INFO] [1796836424.654850]: ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796836425.158049]: ArmController: Trajectory controlling complete
+STOP. Rising off the contact did not reach the target (joint error 0.309 rad).
+Waiting for the arm to settle, then retrying this step once.
+Rising off the contact
+  target joints [-0.227  0.057 -0.164 -1.867  0.01   1.933 -1.297]
+

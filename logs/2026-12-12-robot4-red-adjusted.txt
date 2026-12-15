@@ -1,0 +1,312 @@
+meam520@meam520-Panda-Robot-4:~$ python3 final.py match
+python3: can't open file 'final.py': [Errno 2] No such file or directory
+meam520@meam520-Panda-Robot-4:~$  cd ~/meam520_ws/src/meam520_labs/labs/final
+bash: cd: /home/meam520/meam520_ws/src/meam520_labs/labs/final: No such file or directory
+meam520@meam520-Panda-Robot-4:~$ cd ~/meam520_ws/src/meam520_labs/labs/final
+meam520@meam520-Panda-Robot-4:~/meam520_ws/src/meam520_labs/labs/final$   python3 final.py match
+
+[INFO] [1797099447.214565]: Waiting for collision behaviour services...
+[INFO] [1797099448.425341]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1797099448.506270156]: Loading robot model 'panda'...
+[ INFO] [1797099449.812856434]: Ready to take commands for planning group panda_arm.
+[FATAL] [1797099449.818880051]: Group 'hand' was not found.
+[INFO] [1797099449.819220]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1797099450.326326]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1797099451.262959]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode match
+Closing with close_gripper()
+[INFO] [1797099455.456604]: ArmController: Trajectory controlling complete
+
+********************
+** RED TEAM **
+********************
+
+Waiting for start... Press ENTER to begin!
+Go!
+
+Moving the camera over the static pad
+  target joints [-0.153  0.076 -0.163 -1.321  0.013  1.396  0.472]
+
+[INFO] [1797099459.799427]: ArmController: Trajectory controlling complete
+  arrived at t=4.5 s, joint error 0.001 rad, moved 0.497 rad
+Blocks in the base frame (meters):
+  cube3_static      x=  0.620  y= -0.189  z= 0.207  yaw=-13.4 deg  tilt= 5.3 deg  frames= 6  pad_dist=0.062
+Static pad center is x=0.562 y=-0.169. Camera z is not used to set the grasp height.
+Camera bias: no. Read/true cube3_static 1.05. The wrist is not turned.
+Order: cube3_static (on the pad)
+Block 1 of the stack is cube3_static at [ 0.62  -0.189]
+Moving the camera over cube3_static for a closer look
+  target joints [-0.12   0.183 -0.195 -1.631  0.036  1.811  0.699]
+[INFO] [1797099465.445456]: ArmController: Trajectory controlling complete
+  arrived at t=10.0 s, joint error 0.001 rad, moved 0.578 rad
+cube3_static is at x=0.617 y=-0.204, 16 mm from where the camera was aimed, yaw -12.3 deg.
+Moving over the block
+  target joints [-0.137  0.333 -0.209 -1.688  0.075  2.014  0.634]
+[INFO] [1797099470.670794]: ArmController: Trajectory controlling complete
+  arrived at t=15.2 s, joint error 0.001 rad, moved 0.270 rad
+Down onto the block
+  target joints [-0.127  0.404 -0.216 -1.772  0.102  2.165  0.617]
+[INFO] [1797099475.175119]: ArmController: Trajectory controlling complete
+  arrived at t=19.7 s, joint error 0.001 rad, moved 0.190 rad
+[ERROR] [1797099475.181039]: Got a transition callback on a goal handle that we're not tracking
+Gripper closed in 15.2 s (t=34.9 s), fingers 35.8 mm apart.
+That is narrower than a 50 mm cube. The block is probably held by a corner.
+Lifting the block
+  target joints [-0.137  0.333 -0.209 -1.688  0.075  2.014  0.634]
+[INFO] [1797099494.756459]: ArmController: Trajectory controlling complete
+  arrived at t=39.3 s, joint error 0.001 rad, moved 0.189 rad
+Moving above the goal pad
+  target joints [ 0.214  0.138  0.082 -1.956 -0.013  2.093  1.086]
+[INFO] [1797099499.423657]: ArmController: Trajectory controlling complete
+  arrived at t=44.0 s, joint error 0.000 rad, moved 0.732 rad
+Setting block 1 down with the hand at z=0.250, 15 mm above the pad. It sits 0.0 mm off the middle of the hand.
+Lowering onto the tower
+  target joints [ 0.246  0.198  0.048 -2.022 -0.012  2.22   1.086]
+[WARN] [1797099508.305176]: Move To Touch did not end in making contact
+[INFO] [1797099508.308679]: ArmInterface: Trajectory controlling complete
+Gripper opened in 2.0 s (t=54.8 s).
+Recorded hand height z=0.250 for the next block.
+Stacked 1 block(s) on the goal pad, 55 s since the start.
+Rising off the tower
+  target joints [ 0.195  0.102  0.101 -1.883 -0.011  1.985  1.085]
+^C[INFO] [1797099513.506752]: ArmController: Trajectory controlling complete
+STOP. Rising off the tower did not reach the target (joint error 0.202 rad).
+  arm status: mode 2, errors none, collision flag False
+Waiting for the arm to settle, then retrying this step once.
+Rising off the tower
+  target joints [ 0.195  0.102  0.101 -1.883 -0.011  1.985  1.085]
+[ERROR] [1797099514.323664]: Timed out waiting for Joint Trajectory Action Server to connect. Start the action server before running example.
+meam520@meam520-Panda-Robot-4:~/meam520_ws/src/meam520_labs/labs/final$ python3 final.py dynamic
+[INFO] [1797099534.382301]: Waiting for collision behaviour services...
+[INFO] [1797099535.592334]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1797099535.683221104]: Loading robot model 'panda'...
+[ INFO] [1797099536.989036697]: Ready to take commands for planning group panda_arm.
+[FATAL] [1797099536.992472949]: Group 'hand' was not found.
+[INFO] [1797099536.992809]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1797099537.516786]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1797099537.520891]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode dynamic
+Closing with close_gripper()
+[INFO] [1797099541.682400]: ArmController: Trajectory controlling complete
+
+********************
+** RED TEAM **
+********************
+
+Waiting for start... Press ENTER to begin!
+
+Go!
+
+Static blocks are done. Starting the turntable.
+Moving the camera to the near side of the turntable
+  target joints [ 0.683 -0.056  0.862 -1.721  0.043  1.684  2.325]
+[INFO] [1797099575.461306]: ArmController: Trajectory controlling complete
+  arrived at t=5.8 s, joint error 0.000 rad, moved 1.902 rad
+Watching the turntable to measure how fast it turns...
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+cube12_dynamic reads z=0.025 m. Blocks lie near 0.225 m, so the camera's distances are wrong
+and its x and y cannot be trusted. Run stack or match with static blocks first:
+the camera is measured on the static pad.
+measuring the turntable
+Turntable rate is about 0.085 rad/s.
+waiting for a block to come around  rate=0.082
+waiting for a block to come around  rate=0.069
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.039
+waiting for a block to come around  rate=0.047
+waiting for a block to come around  rate=0.072
+waiting for a block to come around  rate=0.073
+waiting for a block to come around  rate=0.073
+waiting for a block to come around  rate=0.073
+waiting for a block to come around  rate=0.073
+waiting for a block to come around  rate=0.073
+waiting for a block to come around  rate=0.073
+waiting for a block to come around  rate=0.073
+waiting for a block to come around  rate=0.068
+waiting for a block to come around  rate=0.055
+waiting for a block to come around  rate=0.052
+waiting for a block to come around  rate=0.050
+waiting for a block to come around  rate=0.048
+waiting for a block to come around  rate=0.046
+waiting for a block to come around  rate=0.047
+cwaiting for a block to come around  rate=0.047
+No block taken from the turntable this time.
+waiting for a block to come around  rate=0.047
+waiting for a block to come around  rate=0.047
+^CNo block taken from the turntable this time.
+No more blocks coming into reach.
+match finished with 0 block(s) on the tower, 0 of them from the turntable, in 53 s.
+dynamic stopped without a block on the goal pad. The lines above say where.
+meam520@meam520-Panda-Robot-4:~/meam520_ws/src/meam520_labs/labs/final$ python3 final.py match
+[INFO] [1797099775.211215]: Waiting for collision behaviour services...
+[INFO] [1797099776.421951]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1797099776.499766520]: Loading robot model 'panda'...
+[ INFO] [1797099777.567984604]: Ready to take commands for planning group panda_arm.
+[FATAL] [1797099777.576786114]: Group 'hand' was not found.
+[INFO] [1797099777.577112]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1797099778.012351]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1797099778.017090]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.662 0.169]
+Mode match
+Closing with close_gripper()
+[ERROR] [1797099778.425032]: Got a transition callback on a goal handle that we're not tracking
+[INFO] [1797099782.827058]: ArmController: Trajectory controlling complete
+
+********************
+** RED TEAM **
+********************
+
+Waiting for start... Press ENTER to begin!
+
+Go!
+
+Moving the camera over the static pad
+  target joints [-0.153  0.076 -0.163 -1.321  0.013  1.396  0.472]
+[ERROR] [1797099785.834362]: Got a transition callback on a goal handle that we're not tracking
+[INFO] [1797099789.597701]: ArmController: Trajectory controlling complete
+  arrived at t=4.6 s, joint error 0.001 rad, moved 0.497 rad
+Blocks in the base frame (meters):
+  cube3_static      x=  0.633  y= -0.080  z= 0.199  yaw= +4.9 deg  tilt= 0.6 deg  frames= 6  pad_dist=0.114
+Static pad center is x=0.562 y=-0.169. Camera z is not used to set the grasp height.
+Camera bias: no. Read/true cube3_static 1.07. The wrist is not turned.
+Order: cube3_static (on the pad)
+Block 1 of the stack is cube3_static at [ 0.633 -0.08 ]
+Moving the camera over cube3_static for a closer look
+  target joints [-0.035  0.146 -0.106 -1.677  0.016  1.823  0.556]
+[INFO] [1797099795.186620]: ArmController: Trajectory controlling complete
+  arrived at t=10.0 s, joint error 0.001 rad, moved 0.582 rad
+cube3_static is at x=0.631 y=-0.110, 30 mm from where the camera was aimed, yaw +4.9 deg.
+That is far from the middle of the picture. Looking once more from above it.
+Moving the camera over cube3_static for a closer look
+  target joints [-0.068  0.158 -0.125 -1.663  0.02   1.819  0.503]
+[INFO] [1797099799.920106]: ArmController: Trajectory controlling complete
+  arrived at t=14.8 s, joint error 0.001 rad, moved 0.067 rad
+cube3_static is at x=0.632 y=-0.106, 4 mm from where the camera was aimed, yaw +5.2 deg.
+Moving over the block
+  target joints [-0.053  0.3   -0.126 -1.732  0.041  2.029  0.502]
+[INFO] [1797099805.064060]: ArmController: Trajectory controlling complete
+  arrived at t=19.9 s, joint error 0.001 rad, moved 0.263 rad
+Down onto the block
+  target joints [-0.044  0.371 -0.135 -1.815  0.06   2.182  0.49 ]
+[INFO] [1797099809.464345]: ArmController: Trajectory controlling complete
+  arrived at t=24.3 s, joint error 0.001 rad, moved 0.190 rad
+Gripper closed in 15.2 s (t=39.5 s), fingers 35.9 mm apart.
+That is narrower than a 50 mm cube. The block is probably held by a corner.
+Lifting the block
+  target joints [-0.053  0.3   -0.126 -1.732  0.041  2.029  0.502]
+[INFO] [1797099829.050462]: ArmController: Trajectory controlling complete
+  arrived at t=43.9 s, joint error 0.001 rad, moved 0.190 rad
+Moving above the goal pad
+  target joints [ 0.276  0.438 -0.032 -1.523  0.015  1.96   1.027]
+[INFO] [1797099833.660198]: ArmController: Trajectory controlling complete
+  arrived at t=48.5 s, joint error 0.000 rad, moved 0.679 rad
+Setting block 1 down with the hand at z=0.250, 15 mm above the pad. It sits 0.0 mm off the middle of the hand.
+Lowering onto the tower
+  target joints [ 0.291  0.483 -0.049 -1.597  0.026  2.079  1.02 ]
+[ERROR] [1797099834.409255]: Got a transition callback on a goal handle that we're not tracking
+[WARN] [1797099842.542629]: Move To Touch did not end in making contact
+[INFO] [1797099842.545188]: ArmInterface: Trajectory controlling complete
+Gripper opened in 2.0 s (t=59.4 s).
+Recorded hand height z=0.250 for the next block.
+Stacked 1 block(s) on the goal pad, 59 s since the start.
+Rising off the tower
+  target joints [ 0.268  0.417 -0.023 -1.437  0.01   1.855  1.03 ]
+[INFO] [1797099849.168850]: ArmController: Trajectory controlling complete
+  arrived at t=64.0 s, joint error 0.001 rad, moved 0.285 rad
+Static blocks first. Looking at the pad once more before the turntable.
+Moving the camera over the static pad
+  target joints [-0.153  0.076 -0.163 -1.321  0.013  1.396  0.472]
+[INFO] [1797099852.988693]: ArmController: Trajectory controlling complete
+  arrived at t=67.8 s, joint error 0.001 rad, moved 0.921 rad
+No blocks in the camera view.
+The wrist camera has to point at the pad. Look pose aims the fingers straight down.
+No cube on the static pad.
+Static part: 1 block(s) on the tower after 69 s.
+Static blocks are done. Starting the turntable.
+Moving the camera to the near side of the turntable
+  target joints [ 0.683 -0.056  0.862 -1.721  0.043  1.684  2.325]
+[INFO] [1797099860.336342]: ArmController: Trajectory controlling complete
+  arrived at t=75.2 s, joint error 0.000 rad, moved 2.332 rad
+Watching the turntable to measure how fast it turns...
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+waiting to see a dynamic block
+measuring the turntable
+Turntable rate is about 0.057 rad/s.
+waiting for a block to come around  rate=0.054
+waiting for a block to come around  rate=0.053
+waiting for a block to come around  rate=0.052
+waiting for a block to come around  rate=0.052
+rect10_dynamic reads z=0.085 m. Blocks lie near 0.225 m, so the camera's distances are wrong
+and its x and y cannot be trusted. Run stack or match with static blocks first:
+the camera is measured on the static pad.
+waiting for a block to come around  rate=0.054
+waiting for a block to come around  rate=0.058
+waiting for a block to come around  rate=0.060
+waiting for a block to come around  rate=0.059
+waiting for a block to come around  rate=0.058
+waiting for a block to come around  rate=0.056
+waiting for a block to come around  rate=0.055
+waiting for a block to come around  rate=0.055
+waiting for a block to come around  rate=0.055
+waiting for a block to come around  rate=0.052
+waiting for a block to come around  rate=0.049
+waiting for a block to come around  rate=0.049
+waiting for a block to come around  rate=0.049
+waiting for a block to come around  rate=0.049
+waiting for a block to come around  rate=0.052
+waiting for a block to come around  rate=0.052
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.051
+waiting for a block to come around  rate=0.057
+waiting for a block to come around  rate=0.061
+waiting for a block to come around  rate=0.060
+waiting for a block to come around  rate=0.059
+waiting for a block to come around  rate=0.059
+No block taken from the turntable this time.
+waiting for a block to come around  rate=0.059
+waiting for a block to come around  rate=0.063
+waiting for a block to come around  rate=0.062
+^CNo block taken from the turntable this time.
+No more blocks coming into reach.
+match finished with 1 block(s) on the tower, 0 of them from the turntable, in 123 s.
+meam520@meam520-Panda-Robot-4:~/meam520_ws/src/meam520_labs/labs/final$ 

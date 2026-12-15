@@ -1,0 +1,232 @@
+meam520@meam520-Panda-Robot-1:~$ cd ~/meam520_ws/src/meam520_labs/labs/final
+meam520@meam520-Panda-Robot-1:~/meam520_ws/src/meam520_labs/labs/final$ python3 final.py pick
+[INFO] [1796319682.123904]: Waiting for collision behaviour services...
+[INFO] [1796319683.332942]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1796319683.403311784]: Loading robot model 'panda'...
+[ INFO] [1796319684.709329188]: Ready to take commands for planning group panda_arm.
+[FATAL] [1796319684.715276298]: Group 'hand' was not found.
+[INFO] [1796319684.715558]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1796319686.242089]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1796319686.244442]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode pick
+Press Enter to start. The arm does not move until you do. 
+Moving the camera over the static pad
+  target joints [-0.157  0.194 -0.164 -1.163  0.032  1.355  0.475]
+[INFO] [1796319694.661171]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.904 rad
+Reading the camera for 2 seconds...
+Blocks in the base frame (meters):
+  cube14_dynamic        x=  0.613  y= -0.185  z=  0.204  pad_dist= 0.053
+  cube2_static          x=  0.557  y= -0.109  z=  0.288  pad_dist= 0.060
+  cube5_static          x=  0.507  y= -0.205  z=  0.205  pad_dist= 0.066
+  rect3_static          x=  0.620  y= -0.061  z=  0.246  pad_dist= 0.122
+Static pad center is x=0.562 y=-0.169. A block on it has z near 0.225.
+Selected cube2_static at [ 0.557 -0.109  0.288]
+Hover position [ 0.557 -0.109  0.408]
+Grasp stops at z=0.298, 10 mm above the detected center 0.288.
+Moving to 12 cm above the block
+  target joints [-0.108  0.017 -0.087 -1.841  0.002  1.859 -1.528]
+[INFO] [1796319708.758209]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 2.182 rad
+Descending onto the block.
+Moving vertically to z=0.327
+  target joints [-0.136  0.061 -0.058 -1.996  0.004  2.056 -1.53 ]
+[INFO] [1796319713.834570]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.257 rad
+Moving vertically to z=0.298
+  target joints [-0.156  0.088 -0.039 -2.04   0.004  2.128 -1.53 ]
+[INFO] [1796319718.709862]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.093 rad
+gripper {'position': [0.01702933758497238, 0.01702933758497238], 'force': [0.0, 0.0]}
+Gripper is not fully shut. Something may be between the fingers. Look before you lift.
+Moving vertically to z=0.378
+  target joints [-0.115  0.028 -0.08  -1.905  0.002  1.933 -1.529]
+[ERROR] [1796319735.893673]: Got a transition callback on a goal handle that we're not tracking
+[INFO] [1796319739.636042]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.250 rad
+Moving vertically to z=0.408
+  target joints [-0.108  0.017 -0.086 -1.841  0.002  1.859 -1.528]
+[INFO] [1796319744.486022]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.099 rad
+Carrying the block to the goal pad.
+Moving above the goal pad
+  target joints [ 0.111  0.11   0.189 -1.901 -0.023  2.009 -1.026]
+[INFO] [1796319750.388275]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.641 rad
+Goal pad center in the base frame is [0.562 0.169] at height [0.562 0.169 0.235]
+Moving vertically to z=0.260
+  target joints [ 0.079  0.191  0.222 -2.012 -0.052  2.197 -1.006]
+[INFO] [1796319755.419602]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.240 rad
+Moving vertically to z=0.235
+  target joints [ 0.066  0.225  0.236 -2.035 -0.067  2.253 -0.996]
+[ERROR] [1796319759.176668]: Collision detected. ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796319759.688179]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.020 rad, moved 0.056 rad
+Moving vertically to z=0.324
+  target joints [ 0.106  0.122  0.194 -1.927 -0.026  2.047 -1.023]
+[ERROR] [1796319776.385123]: Collision detected. ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796319776.891664]: ArmController: Trajectory controlling complete
+STOP. Moving vertically to z=0.324 did not reach the target (joint error 0.246 rad).
+Waiting for the arm to settle, then retrying this step once.
+Moving vertically to z=0.324
+  target joints [ 0.106  0.122  0.194 -1.927 -0.026  2.047 -1.023]
+[ERROR] [1796319778.212639]: Collision detected. ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796319778.724357]: ArmController: Trajectory controlling complete
+STOP. Moving vertically to z=0.324 did not reach the target (joint error 0.246 rad).
+The arm is at [ 0.069  0.213  0.233 -2.027 -0.063  2.24  -0.998]
+If the log says the pose hits the table, do not retry lower. Ask the TA.
+pick finished.
+meam520@meam520-Panda-Robot-1:~/meam520_ws/src/meam520_labs/labs/final$  python3 final.py pick
+[INFO] [1796320000.277721]: Waiting for collision behaviour services...
+[INFO] [1796320001.488051]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1796320001.584576120]: Loading robot model 'panda'...
+[ INFO] [1796320002.694016180]: Ready to take commands for planning group panda_arm.
+[FATAL] [1796320002.698473707]: Group 'hand' was not found.
+[INFO] [1796320002.698833]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1796320003.122157]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1796320003.239498]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode pick
+Press Enter to start. The arm does not move until you do. 
+Moving the camera over the static pad
+  target joints [-0.157  0.194 -0.164 -1.163  0.032  1.355  0.475]
+[INFO] [1796320010.646734]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 1.968 rad
+Reading the camera for 2 seconds...
+Blocks in the base frame (meters):
+  cube14_dynamic        x=  0.580  y= -0.233  z=  0.212  pad_dist= 0.067
+  cube2_static          x=  0.575  y= -0.134  z=  0.287  pad_dist= 0.037
+  cube5_static          x=  0.469  y= -0.180  z=  0.202  pad_dist= 0.094
+  rect3_static          x=  0.624  y= -0.070  z=  0.235  pad_dist= 0.116
+Static pad center is x=0.562 y=-0.169. A block on it has z near 0.225.
+Selected cube2_static at [ 0.575 -0.134  0.287]
+Hover position [ 0.575 -0.134  0.407]
+Grasp stops at z=0.297, 10 mm above the detected center 0.287.
+Moving to 12 cm above the block
+  target joints [-0.182  0.089 -0.049 -1.754  0.005  1.843 -1.945]
+[ERROR] [1796320014.874476]: Got a transition callback on a goal handle that we're not tracking
+[INFO] [1796320021.516284]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 2.542 rad
+Descending onto the block.
+Moving vertically to z=0.327
+  target joints [-2.160e-01  1.280e-01 -1.400e-02 -1.910e+00  2.000e-03  2.038e+00
+ -1.943e+00]
+[INFO] [1796320026.601440]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.258 rad
+Moving vertically to z=0.297
+  target joints [-2.390e-01  1.540e-01  1.000e-02 -1.954e+00 -2.000e-03  2.108e+00
+ -1.940e+00]
+[INFO] [1796320031.521791]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.093 rad
+gripper {'position': [0.00011787167022703215, 0.00011787167022703215], 'force': [0.0, 0.0]}
+Gripper looks closed on empty air.
+Moving vertically to z=0.377
+  target joints [-0.19   0.098 -0.041 -1.819  0.004  1.917 -1.945]
+[INFO] [1796320039.553473]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.250 rad
+Moving vertically to z=0.407
+  target joints [-0.182  0.089 -0.049 -1.754  0.005  1.843 -1.945]
+[INFO] [1796320044.333657]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.100 rad
+Carrying the block to the goal pad.
+Moving above the goal pad
+  target joints [ 0.095  0.11   0.206 -1.901 -0.025  2.009 -1.403]
+[INFO] [1796320050.064038]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.696 rad
+Goal pad center in the base frame is [0.562 0.169] at height [0.562 0.169 0.235]
+Moving vertically to z=0.260
+  target joints [ 0.049  0.192  0.254 -2.011 -0.059  2.196 -1.38 ]
+[INFO] [1796320055.132674]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.245 rad
+Moving vertically to z=0.235
+  target joints [ 0.029  0.227  0.274 -2.035 -0.079  2.252 -1.367]
+^C[INFO] [1796320060.626764]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.079 rad
+Moving vertically to z=0.315
+  target joints [ 0.083  0.131  0.218 -1.941 -0.032  2.068 -1.398]
+[ERROR] [1796320061.977101]: Timed out waiting for Joint Trajectory Action Server to connect. Start the action server before running example.
+meam520@meam520-Panda-Robot-1:~/meam520_ws/src/meam520_labs/labs/final$ python3 final.py pick
+[INFO] [1796320075.990525]: Waiting for collision behaviour services...
+[INFO] [1796320077.200782]: ArmController: Collision Service Not found. It will not be possible to change collision behaviour of robot!
+[ INFO] [1796320077.291148009]: Loading robot model 'panda'...
+[ INFO] [1796320078.404643400]: Ready to take commands for planning group panda_arm.
+[FATAL] [1796320078.409461783]: Group 'hand' was not found.
+[INFO] [1796320078.409827]: ArmController: MoveGroup was not found! This is okay if moveit service is not required!
+[INFO] [1796320078.831586]: GripperInterface: Waiting for gripper action servers... 
+[INFO] [1796320078.834108]: GripperInterface: Gripper action servers ready.
+Team red
+Static pad [ 0.562 -0.169] goal pad [0.562 0.169]
+Mode pick
+Press Enter to start. The arm does not move until you do. 
+Moving the camera over the static pad
+  target joints [-0.157  0.194 -0.164 -1.163  0.032  1.355  0.475]
+[INFO] [1796320088.577848]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 2.279 rad
+Reading the camera for 2 seconds...
+Blocks in the base frame (meters):
+  cube14_dynamic        x=  0.580  y= -0.233  z=  0.212  pad_dist= 0.067
+  cube2_static          x=  0.573  y= -0.156  z=  0.288  pad_dist= 0.017
+  cube5_static          x=  0.469  y= -0.179  z=  0.201  pad_dist= 0.094
+  rect3_static          x=  0.611  y= -0.082  z=  0.235  pad_dist= 0.100
+Static pad center is x=0.562 y=-0.169. A block on it has z near 0.225.
+Selected cube2_static at [ 0.573 -0.156  0.288]
+Hover position [ 0.573 -0.156  0.408]
+Grasp stops at z=0.298, 10 mm above the detected center 0.288.
+Moving to 12 cm above the block
+  target joints [-0.229  0.1   -0.038 -1.737  0.004  1.836 -2.52 ]
+[INFO] [1796320100.663511]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 3.091 rad
+Descending onto the block.
+Moving vertically to z=0.328
+  target joints [-2.720e-01  1.380e-01  7.000e-03 -1.894e+00 -1.000e-03  2.032e+00
+ -2.516e+00]
+[INFO] [1796320105.634683]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.261 rad
+Moving vertically to z=0.298
+  target joints [-0.301  0.164  0.037 -1.938 -0.007  2.102 -2.512]
+[INFO] [1796320110.534168]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.097 rad
+gripper {'position': [0.01640484668314457, 0.01640484668314457], 'force': [0.0, 0.0]}
+Gripper is not fully shut. Something may be between the fingers. Look before you lift.
+Moving vertically to z=0.378
+  target joints [-0.239  0.109 -0.027 -1.802  0.003  1.911 -2.519]
+[INFO] [1796320131.542491]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.256 rad
+Moving vertically to z=0.408
+  target joints [-0.229  0.1   -0.038 -1.737  0.004  1.836 -2.52 ]
+[INFO] [1796320136.318557]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.100 rad
+Carrying the block to the goal pad.
+Moving above the goal pad
+  target joints [ 0.071  0.111  0.23  -1.901 -0.028  2.009 -1.94 ]
+[INFO] [1796320142.215430]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.745 rad
+Goal pad center in the base frame is [0.562 0.169] at height [0.562 0.169 0.235]
+Moving vertically to z=0.260
+  target joints [ 0.003  0.194  0.302 -2.011 -0.071  2.196 -1.911]
+[INFO] [1796320147.252296]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.001 rad, moved 0.258 rad
+Moving vertically to z=0.235
+  target joints [-0.027  0.231  0.333 -2.035 -0.096  2.251 -1.894]
+[ERROR] [1796320150.987979]: Collision detected. ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796320151.492782]: ArmController: Trajectory controlling complete
+  arrived, joint error 0.023 rad, moved 0.066 rad
+Moving vertically to z=0.324
+  target joints [ 0.061  0.123  0.241 -1.927 -0.033  2.046 -1.937]
+[ERROR] [1796320168.272771]: Collision detected. ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796320168.784419]: ArmController: Trajectory controlling complete
+STOP. Moving vertically to z=0.324 did not reach the target (joint error 0.273 rad).
+Waiting for the arm to settle, then retrying this step once.
+Moving vertically to z=0.324
+  target joints [ 0.061  0.123  0.241 -1.927 -0.033  2.046 -1.937]
+[ERROR] [1796320170.102370]: Collision detected. ArmController: Panda limb failed to reach commanded joint positions.
+[INFO] [1796320170.607447]: ArmController: Trajectory controlling complete
+STOP. Moving vertically to z=0.324 did not reach the target (joint error 0.273 rad).
+The arm is at [-0.02   0.219  0.325 -2.026 -0.09   2.239 -1.898]
+If the log says the pose hits the table, do not retry lower. Ask the TA.
+pick finished.
+meam520@meam520-Panda-Robot-1:~/meam520_ws/src/meam520_labs/labs/final$ 
