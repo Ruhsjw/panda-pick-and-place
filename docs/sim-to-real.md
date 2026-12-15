@@ -1,5 +1,7 @@
 # Sim to real
 
+The program reached the final round of the MEAM 5200 pick-and-place competition and finished second. The scored tower was three cubes. A cube--rectangle--cube stack was completed in practice and was not on the sheet, because the match clock had already stopped.
+
 Gazebo and the course camera agree with the drawing. The pads are at x = 0.562 m and the block heights read near 0.225 m and 0.275 m. A grasp there closes on the full face, about 50.8 mm between the fingers.
 
 The four lab robots do not share that camera. After the hardware sessions, Robot 1 and Robot 4 were the ones whose converted x, y, z landed on the blocks. Robot 2 and Robot 3 were not. Robot 3 was measured: distances came out at about 0.42 of the true distance, so a block on the pad was reported near z = 0.45 m, and the sideways error at the scan was 10 to 20 cm. Robot 2 was in the same class of camera. The numbers below are the changes that followed, in the order they were made.

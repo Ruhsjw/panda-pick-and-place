@@ -1,8 +1,10 @@
-# Panda sim-to-real block stacking
+# Panda pick and place
 
 A Franka Emika Panda pick-and-place program for the MEAM 5200 final.
 It stacks static cubes on the goal pad. The same file runs in Gazebo and on the real arm.
 `final.py` is the version used in the knockout rounds.
+
+The team reached the final round and finished second. The tallest tower that was scored was three cubes. A cube, then a rectangular block, then another cube was also built, and was not scored because time ran out.
 
 The course workspace supplies forward kinematics, inverse kinematics, and `ArmController`.
 This repository is the match script, the hardware logs, and the record of what changed between simulation and the robots.
@@ -11,11 +13,11 @@ This repository is the match script, the hardware logs, and the record of what c
 
 Simulation, four static blocks, one tower:
 
-https://github.com/Ruhsjw/panda-sim-to-real-stack/blob/main/videos/sim-four-static-blocks.mp4
+https://github.com/Ruhsjw/panda-pick-and-place/blob/main/videos/sim-four-static-blocks.mp4
 
-Real robot, three cubes. This is the tallest tower that was scored. The team finished second in the final round.
+Real robot, three cubes. This is the stack from the final round, where the team placed second.
 
-https://github.com/Ruhsjw/panda-sim-to-real-stack/blob/main/videos/real-three-cubes.mp4
+https://github.com/Ruhsjw/panda-pick-and-place/blob/main/videos/real-three-cubes.mp4
 
 Original copies, if the files above are slow to open:
 
